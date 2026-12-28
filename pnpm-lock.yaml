@@ -15,8 +15,8 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
       vnu-jar:
-        specifier: 26.10.11
-        version: 26.10.11
+        specifier: 26.12.22
+        version: 26.12.22
 
   apps/site:
     dependencies:
@@ -1893,8 +1893,8 @@ packages:
       jsdom:
         optional: true
 
-  vnu-jar@26.10.11:
-    resolution: {integrity: sha512-YKqIChv06STl9LWSVx/7A3+qwgvfK2YHUv4E1KNVOHHDuESLEOfF1c8FD2XdFS3juaO5E33qdx99mmjOrm7afQ==}
+  vnu-jar@26.12.22:
+    resolution: {integrity: sha512-2wQDd2KJux5itvgwh+f1uND8lwLHFhfOgLL8TrXzgKxr4erSnTvJoijp+TyWm2pjcd1zofj4vHaFmjQEcW256Q==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -3789,7 +3789,7 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  vnu-jar@26.10.11: {}
+  vnu-jar@26.12.22: {}
 
   volar-service-css@0.0.71(@volar/language-service@2.4.28):
     dependencies:
